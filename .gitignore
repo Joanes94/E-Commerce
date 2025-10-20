@@ -3,3 +3,4 @@
 /public/uploads
 /.env
 /storage/*.key
+config/firebase/firebase-key.json
